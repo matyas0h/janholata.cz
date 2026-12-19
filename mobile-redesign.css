@@ -1,0 +1,36 @@
+/* V11: mobile-first hero rebuilt as three intentional stacked regions. */
+@media (max-width: 599px) {
+  :root { --edge: 24px; }
+  .cover { display:flex!important; flex-direction:column; min-height:0!important; overflow:visible; background:#211913; isolation:isolate; }
+  .cover .bar { order:0; flex:0 0 auto; position:relative; z-index:30; width:100%; height:72px!important; padding-inline:var(--edge); background:#211913; }
+  .cover .bar::before { background:rgba(233,201,158,.25); }
+  .wordmark { font-size:clamp(21px,6vw,27px); white-space:nowrap; }
+  .cover .portrait { order:1; position:relative!important; inset:auto!important; width:100%; height:clamp(260px,77vw,420px)!important; min-height:0; flex:none; overflow:hidden; background:#302016; opacity:1; }
+  .cover .portrait img { position:absolute!important; display:block; top:0!important; left:50%!important; width:100%!important; height:100%!important; max-width:none; object-fit:cover; object-position:center 25%; transform:translateX(-50%); clip-path:none!important; -webkit-mask-image:none!important; mask-image:none!important; }
+  .cover .portrait::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom,transparent 58%,rgba(33,25,19,.25) 82%,#211913 100%); pointer-events:none; }
+  .cover .hero { order:2; width:100%; margin:0!important; padding:22px var(--edge) 62px!important; min-height:0!important; position:relative; z-index:2; display:block!important; }
+  .cover .lead { max-width:100%; }
+  .cover .kicker { margin:0 0 18px; font-size:10px; letter-spacing:.16em; }
+  .cover .lead h1 { margin:0; max-width:500px; font-size:clamp(46px,11.8vw,68px)!important; line-height:1.04; letter-spacing:-.055em; }
+  .cover .lead h1 em { display:block; margin-top:3px; font-size:1.07em; }
+  .cover .lead p { max-width:38ch; margin:23px 0 28px; font-size:15px; line-height:1.7; }
+  .cover .actions { display:flex; flex-wrap:wrap; gap:15px 20px; align-items:center; }
+  .cover .primary { min-height:48px; padding:0 17px; }
+  .cover .secondary { min-height:44px; }
+  .bar > nav#navigation { top:calc(100% + 1px); left:var(--edge); right:var(--edge); background:#211913!important; border:1px solid rgba(233,201,158,.32); box-shadow:0 22px 45px rgba(0,0,0,.4); }
+  .bar > .toggle[aria-expanded="true"] + nav#navigation { display:block; }
+  .courses { padding-top:58px; }
+  .section-top h2,.ventures-heading h2 { font-size:clamp(42px,10vw,59px); }
+  .ventures { padding-block:62px; }
+  .venture-image { height:clamp(190px,55vw,280px); }
+  .venture-content { padding:22px; }
+  .footer-cta { padding-block:60px; }
+  .footer-cta h2 { font-size:clamp(36px,9vw,50px); }
+  .footer-cta-button { width:48px; height:48px; }
+}
+@media (max-width:370px) { :root { --edge:19px; } .cover .bar { height:66px!important; } .cover .portrait { height:255px!important; } .cover .lead h1 { font-size:45px!important; } }
+@media (prefers-reduced-motion:no-preference) and (max-width:599px) {
+  /* Animate the image container, not the image itself: prevents flash and cropping jumps. */
+  .intro-ready:not(.intro-play) .cover .portrait { opacity:0; transform:translateY(12px); filter:blur(8px); }
+  .intro-ready.intro-play .cover .portrait { opacity:1; transform:none; filter:blur(0); transition:opacity 1.15s ease .1s,transform 1.4s cubic-bezier(.22,1,.36,1) .1s,filter 1.2s ease .1s!important; }
+}

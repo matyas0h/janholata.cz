@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19120e">
+  <title>Jan Holata — Lektor společenské etikety</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Jan Holata, lektor společenské etikety od roku 2009. Kurzy stolování, oblékání a obchodní etikety pro firmy, jednotlivce i školy.">
+  <link rel="icon" href="assets/jan-holata-mark.png" type="image/png">
+  <link rel="preload" as="image" href="assets/jan-holata.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script>document.documentElement.classList.add("intro-ready");</script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="mobile-refinement.css">
+  <link rel="stylesheet" href="mobile-redesign.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7.2 2.5H4.4a2 2 0 0 0-2 2.2 19.2 19.2 0 0 0 17 17 2 2 0 0 0 2.2-2v-3a2 2 0 0 0-1.7-2 13 13 0 0 1-3.3-.9 2 2 0 0 0-2.1.4l-1.4 1.5a15 15 0 0 1-5-5L9.6 9a2 2 0 0 0 .4-2A13 13 0 0 1 9 4.2a2 2 0 0 0-1.8-1.7Z"/></symbol>
+  </svg>
+  <main>
+    <section class="cover" id="uvod" tabindex="-1" aria-labelledby="heading">
+      <div class="portrait" data-intro="portrait">
+        <img src="assets/jan-holata.webp" width="1800" height="1800" decoding="async" fetchpriority="high" alt="Jan Holata, lektor společenské etikety">
+      </div>
+      <header class="frame bar" data-intro="header">
+        <a class="wordmark" href="#uvod" aria-label="Jan Holata – úvod">
+          <img class="brand-mark" src="assets/jan-holata-mark.png" alt="" width="44" height="44">
+          Jan Holata
+        </a>
+        <button class="toggle" type="button" aria-controls="navigation" aria-expanded="false">
+          <span>Menu</span><i aria-hidden="true"></i>
+        </button>
+        <nav id="navigation" aria-label="Hlavní navigace">
+          <div class="links">
+            <a href="#kurzy">Kurzy etikety</a>
+            <a href="#projekty">Projekty</a>
+            <a href="#o-mne">O mně</a>
+            <a href="https://www.etiketadoskol.cz/" target="_blank" rel="noopener">Etiketa do škol <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="#kontakt">Kontakt</a>
+          </div>
+          <a class="phone" href="tel:+420736726643"><svg aria-hidden="true"><use href="#phone"/></svg>+420 736 726 643</a>
+        </nav>
+      </header>
+      <div class="hero frame">
+        <div class="lead">
+          <div class="kicker" data-intro="kicker">Lektor etikety od roku 2009</div>
+          <h1 id="heading" data-intro="heading">Etiketa pro <em>každý den.</em></h1>
+          <p data-intro="description">Jsem Jan Holata. Pomáhám dětem i&nbsp;dospělým cítit se jistě při prvním setkání i&nbsp;u&nbsp;slavnostního stolu.</p>
+          <div class="actions" data-intro="actions">
+            <a class="primary" href="#kurzy">Vybrat kurz <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+            <a class="secondary" href="https://www.kurzy-etikety.cz/poptavka" target="_blank" rel="noopener">Domluvit kurz <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="courses" id="kurzy" tabindex="-1" aria-labelledby="course-title">
+      <div class="frame">
+        <div class="section-top" data-reveal>
+          <h2 id="course-title">Kurzy <em>etikety</em></h2>
+          <div class="controls">
+            <button type="button" aria-label="Předchozí kurz" aria-controls="list" class="previous"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10h36m-8-8 8 8-8 8"/></svg></button>
+            <button type="button" aria-label="Další kurz" aria-controls="list" class="next"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M2 10h36m-8-8 8 8-8 8"/></svg></button>
+          </div>
+        </div>
+        <ul class="rail" id="list" aria-label="Nabídka kurzů">
+          <li data-reveal>
+            <a href="https://www.kurzy-etikety.cz/kurzy-etikety-stolovani" target="_blank" rel="noopener">
+              <div class="photo"><img src="assets/stolovani.jpg" alt="" loading="lazy"></div>
+              <h3>Etiketa stolování <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.kurzy-etikety.cz/kurz-etikety-oblekani" target="_blank" rel="noopener">
+              <div class="photo"><img src="assets/obleceni.jpg" alt="" loading="lazy"></div>
+              <h3>Etiketa oblékání <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.kurzy-etikety.cz/kurz-obchodni-etikety" target="_blank" rel="noopener">
+              <div class="photo"><img src="assets/obchod.jpg" alt="" loading="lazy"></div>
+              <h3>Obchodní etiketa <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.kurzy-etikety.cz/kurz-stolniceni" target="_blank" rel="noopener">
+              <div class="photo"><img src="assets/stolniceni.jpg" alt="" loading="lazy"></div>
+              <h3>Stolničení <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.kurzy-etikety.cz/kurz-etikety-pro-jednotlivce" target="_blank" rel="noopener">
+              <div class="photo"><img src="assets/individualni.jpg" alt="" loading="lazy"></div>
+              <h3>Individuální kurz <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="ventures" id="projekty" tabindex="-1" aria-labelledby="ventures-title">
+      <div class="frame">
+        <div class="ventures-heading" data-reveal>
+          <div><span class="eyebrow">Co tvořím</span><h2 id="ventures-title">Moje <em>projekty.</em></h2></div>
+          <p>Dvě cesty, jeden cíl: aby se každý cítil ve společnosti přirozeně a sebejistě.</p>
+        </div>
+        <div class="venture-grid">
+          <a class="venture-card venture-courses" href="https://www.kurzy-etikety.cz/" target="_blank" rel="noopener" data-reveal>
+            <div class="venture-image"><img src="assets/stolovani.jpg" alt="Slavnostně prostřený stůl" loading="lazy"></div>
+            <div class="venture-content"><span class="venture-index">01 / Pro dospělé a firmy</span><div class="venture-line"><h3>Kurzy <em>etikety</em></h3><span class="round-arrow" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><p>Stolování, oblékání i obchodní setkání. Praktické dovednosti pro chvíle, na kterých záleží.</p><span class="venture-link">Prozkoumat kurzy <span aria-hidden="true">↗</span></span></div>
+          </a>
+          <a class="venture-card venture-schools" href="https://www.etiketadoskol.cz/" target="_blank" rel="noopener" data-reveal>
+            <div class="venture-image"><img src="assets/jan-u-knih.jpg" alt="Jan Holata při práci s knihami o etiketě" loading="lazy"></div>
+            <div class="venture-content"><span class="venture-index">02 / Pro školy a děti</span><div class="venture-line"><h3>Etiketa <em>do škol</em></h3><span class="round-arrow" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><p>Společenské chování srozumitelně, hravě a s respektem. Základy, které děti využijí celý život.</p><span class="venture-link">Poznat projekt <span aria-hidden="true">↗</span></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="o-mne" class="profile" tabindex="-1" aria-labelledby="about-title">
+      <div class="frame profile-grid">
+        <h2 id="about-title" data-reveal>O <em>mně</em></h2>
+        <div class="bio-photo" data-reveal>
+          <img src="assets/jan-u-knih.jpg" width="923" height="1641" alt="Jan Holata u stolu s knihami o etiketě" loading="lazy">
+        </div>
+        <div class="story" data-reveal>
+          <p>Už v&nbsp;prvním ročníku hotelové školy v&nbsp;Poděbradech jsem začal pracovat na Pražském hradě. Při slavnostních večeřích jsem zblízka poznal, kolik pozornosti vyžaduje každý detail prostřeného stolu.</p>
+          <p>Od roku 2009 vedu vlastní kurzy etikety. S&nbsp;dětmi zkoušíme, jak se představit nebo správně držet příbor. S&nbsp;dospělými řešíme třeba to, co si obléct podle pozvánky nebo jak přivítat obchodního partnera.</p>
+          <a class="secondary" href="https://www.kurzy-etikety.cz/o-nas" target="_blank" rel="noopener">Více o mně <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" id="kontakt" tabindex="-1" aria-labelledby="contact-title">
+      <div class="contact-orbit" aria-hidden="true"></div>
+      <div class="frame">
+        <div class="contact-head" data-reveal>
+          <span class="eyebrow"><span class="live-dot"></span> Kontakt & spolupráce</span>
+          <div class="contact-heading-row"><h2 id="contact-title">Pojďme vytvořit<br><em>něco výjimečného.</em></h2><p>Ať už připravujete firemní setkání, školní program nebo osobní kurz, rád s vámi proberu možnosti.</p></div>
+        </div>
+        <div class="contact-new-grid">
+          <div class="contact-options" data-reveal>
+            <span class="contact-label">Jak vám mohu pomoci?</span>
+            <a class="contact-option" href="https://www.kurzy-etikety.cz/poptavka" target="_blank" rel="noopener"><span class="option-icon"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i></span><span class="option-copy"><strong>Chci uspořádat kurz</strong><small>Pro firmy, skupiny i jednotlivce</small></span><span class="option-arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+            <a class="contact-option" href="https://www.etiketadoskol.cz/" target="_blank" rel="noopener"><span class="option-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><span class="option-copy"><strong>Etiketa pro naši školu</strong><small>Programy pro děti a studenty</small></span><span class="option-arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+            <a class="contact-option" href="mailto:info@kurzy-etikety.cz?subject=Dotaz%20na%20spolupr%C3%A1ci"><span class="option-icon"><i class="fa-regular fa-comments" aria-hidden="true"></i></span><span class="option-copy"><strong>Mám jiný nápad</strong><small>Spolupráce, přednášky a dotazy</small></span><span class="option-arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></a>
+          </div>
+          <aside class="contact-direct" data-reveal>
+            <div class="direct-top"><span class="contact-label">Ozvěte se přímo</span><i class="fa-regular fa-paper-plane" aria-hidden="true"></i></div>
+            <h3>Rád se s vámi<br><em>spojím.</em></h3>
+            <a class="direct-link" href="mailto:info@kurzy-etikety.cz"><span><i class="fa-regular fa-envelope" aria-hidden="true"></i> E-mail</span><strong>info@kurzy-etikety.cz</strong></a>
+            <a class="direct-link" href="tel:+420736726643"><span><i class="fa-solid fa-phone" aria-hidden="true"></i> Telefon</span><strong>+420 736 726 643</strong></a>
+            <div class="direct-signoff"><span class="signature-line"></span><span>Těším se na setkání.<br><em>Jan Holata</em></span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-cta" data-reveal><div class="footer-cta-copy"><span class="eyebrow">Zůstaňme v kontaktu</span><h2>Každé setkání<br><em>někde začíná.</em></h2><p>Máte otázku nebo plánujete kurz? Rád se s vámi domluvím.</p></div><a href="mailto:info@kurzy-etikety.cz" class="footer-cta-button" aria-label="Napsat Janu Holatovi"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+      <div class="footer-main">
+        <div class="footer-brand"><a class="wordmark" href="#uvod"><img class="brand-mark" src="assets/jan-holata-mark.png" alt="" width="44" height="44">Jan Holata</a><p>Společenská etiketa pro přirozenou jistotu.<br>Pro každodenní chvíle i velké okamžiky.</p><span class="footer-since">LEKTOR ETIKETY OD ROKU 2009</span></div>
+        <nav class="footer-column" aria-label="Navigace v patičce"><span>Na stránce</span><a href="#uvod">Úvod</a><a href="#kurzy">Kurzy etikety</a><a href="#projekty">Projekty</a><a href="#o-mne">O mně</a><a href="#kontakt">Kontakt</a></nav>
+        <div class="footer-column"><span>Projekty</span><a href="https://www.kurzy-etikety.cz/" target="_blank" rel="noopener">Kurzy etikety <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://www.etiketadoskol.cz/" target="_blank" rel="noopener">Etiketa do škol <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><span class="footer-social-title">Sledujte mě</span><div class="footer-social"><a href="https://www.instagram.com/kurzyetikety.cz/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.facebook.com/KurzyEtikety" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/jan-holata-13517278/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></div></div>
+        <div class="footer-column footer-reach"><span>Kontakt</span><a href="mailto:info@kurzy-etikety.cz">info@kurzy-etikety.cz</a><a href="tel:+420736726643">+420 736 726 643</a><a class="footer-reach-cta" href="https://www.kurzy-etikety.cz/poptavka" target="_blank" rel="noopener">Poptat kurz <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+      </div>
+      <div class="footer-bottom"><small>© <span id="year">2026</span> Jan Holata. Všechna práva vyhrazena.</small><span class="footer-motto">Se stylem. S respektem. S jistotou.</span><a href="#uvod" class="back-top">Zpět nahoru <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></div>
+    </div>
+  </footer>
+</body>
+</html>
